@@ -1,0 +1,23 @@
+{
+  "name": "website-testing",
+  "version": "1.0.0",
+  "description": "test reads",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://saveethapraveen@github.com/saveethapraveen/Website-testing.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/saveethapraveen/Website-testing/issues"
+  },
+  "homepage": "https://github.com/saveethapraveen/Website-testing#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
